@@ -14,7 +14,7 @@ public class Phone {
     public Phone(String number, String model) {
         this.number = number;
         this.model = model;
-        this.weight = 200;
+        this.weight = 210;
     }
 
     public Phone() {
